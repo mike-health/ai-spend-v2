@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap');
 
 :root {
-  --bg:        #080808;
-  --surface:   #0e0e0e;
-  --surface2:  #141414;
-  --surface3:  #1a1a1a;
+  --bg:        #1a1a2e;
+  --surface:   #222240;
+  --surface2:  #2a2a4a;
+  --surface3:  #333358;
   --border:    rgba(255,255,255,0.06);
   --border2:   rgba(255,255,255,0.12);
   --border3:   rgba(255,255,255,0.20);
-  --text:      #e8e8e8;
-  --text2:     #666;
-  --text3:     #333;
+  --text:      #f0f0f5;
+  --text2:     #9999bb;
+  --text3:     #666688;
   --accent:    #c8f0d8;       /* cold mint — primary accent */
   --accent2:   #7dd8a8;       /* mid mint */
   --accent3:   #3a9e6a;       /* deep mint */
