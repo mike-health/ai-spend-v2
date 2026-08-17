@@ -16,6 +16,8 @@ from .report import backtest_dict, format_backtest, format_scan, write_json
 from .aggressive import discover_aggressive
 from .discover import discover_leaps
 from .scan import scan, scan_to_dict
+from .trader_discovery import asdict, run_nightly_trader_scan, save_report
+
 
 
 def _config_from_args(args: argparse.Namespace) -> StrategyConfig:
@@ -111,6 +113,15 @@ def cmd_sensitivity(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_discover_traders(args: argparse.Namespace) -> int:
+    report = run_nightly_trader_scan()
+    print(json.dumps(asdict(report), indent=2, default=str))
+    if args.out:
+        save_report(report, Path(args.out))
+    return 0
+
+
+
 def build_parser() -> argparse.ArgumentParser:
     shared = argparse.ArgumentParser(add_help=False)
     shared.add_argument("--refresh", action="store_true", help="refetch Yahoo prices")
@@ -133,6 +144,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("sensitivity", parents=[shared])
     sub.add_parser("leaps", parents=[shared])
     sub.add_parser("aggressive", parents=[shared])
+    sub.add_parser("discover-traders", parents=[shared])
     return parser
 
 
@@ -149,6 +161,8 @@ def main() -> int:
         return cmd_leaps(args)
     if args.cmd == "aggressive":
         return cmd_aggressive(args)
+    if args.cmd == "discover-traders":
+        return cmd_discover_traders(args)
     parser.error(f"unknown command {args.cmd}")
     return 2
 

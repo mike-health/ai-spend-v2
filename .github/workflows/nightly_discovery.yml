@@ -1,0 +1,37 @@
+name: Nightly Trader & Model Discovery
+
+on:
+  schedule:
+    # Runs once every night at 02:00 UTC (18:00 PT)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          cd trading
+          pip install pandas numpy pytest
+
+      - name: Run Nightly Trader Discovery & Market Scan
+        run: |
+          cd trading
+          python -m tesla_dislocation discover-traders --out data/results/trader_discovery_nightly.json
+          python -m tesla_dislocation scan --paper --out data/results/scan_daily.json
+
+      - name: Commit and save nightly results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add trading/data/results/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: nightly trader discovery & scan update [skip ci]" && git push)
