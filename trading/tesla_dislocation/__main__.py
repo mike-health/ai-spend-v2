@@ -13,6 +13,7 @@ from .config import StrategyConfig, UniverseConfig
 from .data import load_universe, snapshot_meta
 from .paper import paper_plan
 from .report import backtest_dict, format_backtest, format_scan, write_json
+from .discover import discover_leaps
 from .scan import scan, scan_to_dict
 
 
@@ -67,6 +68,15 @@ def cmd_scan(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_leaps(args: argparse.Namespace) -> int:
+    out_dir = Path(args.out) if args.out else Path("data/results")
+    bundle = discover_leaps(refresh=args.refresh, out_dir=out_dir)
+    print(bundle["study"])
+    print()
+    print(bundle["text"])
+    return 0
+
+
 def cmd_sensitivity(args: argparse.Namespace) -> int:
     prices = _load(args)
     base = _config_from_args(args)
@@ -113,6 +123,7 @@ def build_parser() -> argparse.ArgumentParser:
     scan_p = sub.add_parser("scan", parents=[shared])
     scan_p.add_argument("--paper", action="store_true")
     sub.add_parser("sensitivity", parents=[shared])
+    sub.add_parser("leaps", parents=[shared])
     return parser
 
 
@@ -125,6 +136,8 @@ def main() -> int:
         return cmd_scan(args)
     if args.cmd == "sensitivity":
         return cmd_sensitivity(args)
+    if args.cmd == "leaps":
+        return cmd_leaps(args)
     parser.error(f"unknown command {args.cmd}")
     return 2
 
