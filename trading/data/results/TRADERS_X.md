@@ -19,8 +19,10 @@ follow**, who have the strongest *evidenced* success (published rules + a
 multi-year record, not follower count), and who actually speak to the Tesla
 work we already built.
 
-If you connect Composio (or paste the Finance bookmark list), I will re-rank
-against *your* folder and keep or replace these three.
+Bookmark access was offered twice (Composio MCP in this agent, or paste
+the Finance folder) and **skipped**. This public ranking is the working
+conclusion. I will not block the Tesla book on that folder. If a list
+shows up later, re-rank then — do not wait.
 
 X-finance names I did **not** put in the top three, and why:
 
@@ -207,10 +209,5 @@ dislocation trigger. It adds three gates on top of tickets A/B/C:
 
 Staged tickets in `paper_2026-08-17.md` stay armed **only** on
 `gap z ≤ −1.50`. That is still the only setup all three systems and
-our backtests can share.
-
-## If you want the scan to use *your* Finance folder
-
-Authenticate Composio (X) or paste the bookmark accounts. I will
-re-run this page against that list and say which of these three
-survive.
+our backtests can share. Bookmark re-rank is optional later, not a
+gate on papering A/B/C.
