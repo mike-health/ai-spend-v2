@@ -75,5 +75,6 @@ def test_rank_skips_baseline_and_prefers_more_return():
             fake("c", 2.0, 2),
         ]
     )
-    assert [r.name for r in ranked[:2]] == ["b", "a"]
+    assert ranked[0].name == "c"
+    assert [r.name for r in ranked if r.metrics["total_return"] > 0][1] == "b"
     assert "always_in_leaps" not in [r.name for r in ranked]

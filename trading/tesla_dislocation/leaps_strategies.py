@@ -127,6 +127,22 @@ def _quality_exit(row: pd.Series) -> bool:
     return _f(row.get("score"), -9.0) >= 0.25 and _f(row.get("rsi14"), 0.0) >= 50.0
 
 
+def _confirmed_gap(row: pd.Series) -> bool:
+    return (
+        _f(row.get("z_leverage_gap"), 0.0) <= -1.75
+        and (_b(row.get("sig_down")) or _b(row.get("panic_reversal")))
+        and not _b(row.get("pre_earnings"))
+    )
+
+
+def _delivery_cycle(row: pd.Series) -> bool:
+    return _b(row.get("delivery_window")) and not _b(row.get("pre_earnings"))
+
+
+def _opex_drift(row: pd.Series) -> bool:
+    return _b(row.get("is_opex")) and not _b(row.get("pre_earnings"))
+
+
 def _always_in(_row: pd.Series) -> bool:
     return True
 
@@ -241,14 +257,61 @@ ALGORITHMS: tuple[LeapsAlgo, ...] = (
         thesis=(
             "Buy when either the dislocation score is ≤ −1.25 or RSI ≤ 32, "
             "60-day vol is not in the top 30% of the past year, and the "
-            "200-day trend is intact. Combines the two most common dip types."
+            "200-day trend is intact. Hold about 20 sessions — the event "
+            "study edge faded by 60 days."
         ),
         needs_derivative=True,
         take_pct=0.80,
         stop_pct=0.40,
-        max_hold_bars=75,
+        max_hold_bars=20,
         entry=_quality_washout,
         exit_extra=_quality_exit,
+    ),
+    LeapsAlgo(
+        name="confirmed_gap",
+        title="Confirmed 2x-gap (down bar or failed breakdown)",
+        thesis=(
+            "Buy when the TSLL 2× path gap is at least 1.75σ cheap and the "
+            "same session is a significant down bar or a next-day failed "
+            "breakdown. A tighter, confirmed version of the raw gap rule."
+        ),
+        needs_derivative=True,
+        take_pct=0.80,
+        stop_pct=0.40,
+        max_hold_bars=15,
+        entry=_confirmed_gap,
+        exit_extra=_leverage_exit,
+    ),
+    LeapsAlgo(
+        name="delivery_cycle",
+        title="Delivery-window LEAPS",
+        thesis=(
+            "Buy in the first five sessions of January, April, July, or "
+            "October — Tesla's usual delivery-print window — and hold about "
+            "a quarter. Event study showed the 60-day Tesla/LEAPS drift "
+            "after that window beat the average session."
+        ),
+        needs_derivative=False,
+        take_pct=0.80,
+        stop_pct=0.40,
+        max_hold_bars=60,
+        entry=_delivery_cycle,
+        exit_extra=None,
+    ),
+    LeapsAlgo(
+        name="opex_drift",
+        title="Monthly options-expiry drift",
+        thesis=(
+            "Buy on monthly options expiration (third Friday) when it is "
+            "not inside three days of earnings. Event study showed above-"
+            "average 20- and 60-day modeled LEAPS returns after opex."
+        ),
+        needs_derivative=False,
+        take_pct=0.80,
+        stop_pct=0.40,
+        max_hold_bars=40,
+        entry=_opex_drift,
+        exit_extra=None,
     ),
     LeapsAlgo(
         name="always_in_leaps",

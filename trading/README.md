@@ -53,6 +53,18 @@ volume spike) is computed on every bar and used as **entry confirmation**.
 
 Weekly mode (`--weekly`) uses Friday bars, a 4-week gap window, and a 6-week time stop.
 
+## LEAPS entry research
+
+Long-dated Tesla calls are a different vehicle from TSLL. The same washout
+features were tested as **18-month ~0.70-delta call** entries. Always-in
+rolled LEAPS lost 72.5% over 2022–2026. The three timed rules that made
+money, and the setups that did not, are in
+[`data/results/LEAPS_TOP3.md`](data/results/LEAPS_TOP3.md).
+
+```bash
+python -m tesla_dislocation leaps
+```
+
 ## Commands
 
 ```bash

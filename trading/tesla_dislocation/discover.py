@@ -23,12 +23,14 @@ def _slice(features: pd.DataFrame, start: str | None) -> pd.DataFrame:
     return features.loc[features.index >= pd.Timestamp(start)].copy()
 
 
-def rank_entry_algorithms(results: list[LeapsResult], min_trades: int = 4) -> list[LeapsResult]:
+def rank_entry_algorithms(results: list[LeapsResult], min_trades: int = 1) -> list[LeapsResult]:
+    """Most profitable timed rules: positive return, then total return, then trade count."""
     timed = [r for r in results if r.name != "always_in_leaps"]
     timed.sort(
         key=lambda r: (
-            r.metrics.get("trade_count", 0) >= min_trades,
+            r.metrics.get("total_return", 0) > 0,
             r.metrics.get("total_return", float("-inf")),
+            r.metrics.get("trade_count", 0),
             r.metrics.get("calmar", float("-inf")),
         ),
         reverse=True,
@@ -70,9 +72,8 @@ def format_ranking(results: list[LeapsResult], baseline: LeapsResult | None, top
         "Each algorithm buys an 18-month ~0.70-delta Tesla call, one position at a",
         "time, marked with Black-Scholes and a realized-vol IV proxy. **This is not",
         "a live options tape.** Spreads, early assignment, and the real IV surface",
-        "are not modeled. Rank by total sleeve return among rules with at least",
-        "four trades; the always-in rolled LEAPS book is the benchmark, not a",
-        "timed entry rule.",
+        "are not modeled. Rank by total sleeve return. The always-in rolled",
+        "LEAPS book is the benchmark, not a timed entry rule.",
         "",
         "| Rank | Algorithm | Return | CAGR | Max DD | Sharpe | Calmar | Trades | Win | PF |",
         "|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|",

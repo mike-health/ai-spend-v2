@@ -1,0 +1,1949 @@
+{
+  "window_start": "2022-08-09",
+  "data": {
+    "generated_at_utc": "2026-08-17T19:29:47.390321+00:00",
+    "tickers": {
+      "TSLA": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 340.8900146484375
+      },
+      "TSLL": {
+        "rows": 1009,
+        "start": "2022-08-09",
+        "end": "2026-08-17",
+        "last_close": 8.6850004196167
+      },
+      "TSLR": {
+        "rows": 745,
+        "start": "2023-08-28",
+        "end": "2026-08-17",
+        "last_close": 14.970000267028809
+      },
+      "QQQ": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 729.864990234375
+      },
+      "ARKK": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 81.88999938964844
+      },
+      "RKLB": {
+        "rows": 1437,
+        "start": "2020-11-24",
+        "end": "2026-08-17",
+        "last_close": 81.83499908447266
+      }
+    }
+  },
+  "event_study": [
+    {
+      "name": "all_sessions",
+      "n": 1009,
+      "horizons": {
+        "5": {
+          "n": 1004.0,
+          "tsla_mean": 0.004094544983554301,
+          "tsla_median": -0.0031542167072796667,
+          "tsla_hit": 0.4820717131474104,
+          "leaps_mean": 0.00998971301200173,
+          "leaps_hit": 0.4537987679671458
+        },
+        "20": {
+          "n": 989.0,
+          "tsla_mean": 0.018743934120989576,
+          "tsla_median": -0.008627130808059325,
+          "tsla_hit": 0.48028311425682507,
+          "leaps_mean": 0.05247326291756578,
+          "leaps_hit": 0.4483837330552659
+        },
+        "60": {
+          "n": 949.0,
+          "tsla_mean": 0.06535763759162294,
+          "tsla_median": 0.02016400715772515,
+          "tsla_hit": 0.5426765015806112,
+          "leaps_mean": 0.16074065006155705,
+          "leaps_hit": 0.5027203482045702
+        },
+        "126": {
+          "n": 883.0,
+          "tsla_mean": 0.16126295383941278,
+          "tsla_median": 0.08823999023437468,
+          "tsla_hit": 0.5843714609286523,
+          "leaps_mean": 0.2924858828432583,
+          "leaps_hit": 0.536928487690504
+        }
+      }
+    },
+    {
+      "name": "tsla_sig_down",
+      "n": 67,
+      "horizons": {
+        "5": {
+          "n": 67.0,
+          "tsla_mean": 0.0050178947986280874,
+          "tsla_median": 0.009728140646756867,
+          "tsla_hit": 0.5223880597014925,
+          "leaps_mean": 0.018731511487155673,
+          "leaps_hit": 0.5606060606060606
+        },
+        "20": {
+          "n": 66.0,
+          "tsla_mean": 0.00014444174907236494,
+          "tsla_median": 0.007492978149404306,
+          "tsla_hit": 0.5303030303030303,
+          "leaps_mean": 0.05492034841996255,
+          "leaps_hit": 0.5076923076923077
+        },
+        "60": {
+          "n": 62.0,
+          "tsla_mean": 0.04860801954441683,
+          "tsla_median": 0.02950915843503965,
+          "tsla_hit": 0.5806451612903226,
+          "leaps_mean": 0.14732314642967198,
+          "leaps_hit": 0.47540983606557374
+        },
+        "126": {
+          "n": 56.0,
+          "tsla_mean": 0.14702398917581114,
+          "tsla_median": 0.026510625720315262,
+          "tsla_hit": 0.5357142857142857,
+          "leaps_mean": 0.24353756349607886,
+          "leaps_hit": 0.45454545454545453
+        }
+      }
+    },
+    {
+      "name": "tsll_sig_down",
+      "n": 69,
+      "horizons": {
+        "5": {
+          "n": 69.0,
+          "tsla_mean": 0.005941432843956593,
+          "tsla_median": 0.013314939650369118,
+          "tsla_hit": 0.5362318840579711,
+          "leaps_mean": 0.020984467419983357,
+          "leaps_hit": 0.5735294117647058
+        },
+        "20": {
+          "n": 68.0,
+          "tsla_mean": 0.002037212807429394,
+          "tsla_median": 0.010331900992664123,
+          "tsla_hit": 0.5441176470588235,
+          "leaps_mean": 0.06215377350148205,
+          "leaps_hit": 0.5223880597014925
+        },
+        "60": {
+          "n": 64.0,
+          "tsla_mean": 0.05411447115486928,
+          "tsla_median": 0.03438924089995998,
+          "tsla_hit": 0.59375,
+          "leaps_mean": 0.1631896543752279,
+          "leaps_hit": 0.49206349206349204
+        },
+        "126": {
+          "n": 58.0,
+          "tsla_mean": 0.15699776163925466,
+          "tsla_median": 0.04039333825982938,
+          "tsla_hit": 0.5517241379310345,
+          "leaps_mean": 0.27801815123282553,
+          "leaps_hit": 0.47368421052631576
+        }
+      }
+    },
+    {
+      "name": "dislocation_entry",
+      "n": 4,
+      "horizons": {
+        "5": {
+          "n": 4.0,
+          "tsla_mean": -0.00958295628459277,
+          "tsla_median": 0.010239549951781668,
+          "tsla_hit": 0.5,
+          "leaps_mean": -0.02519530236715742,
+          "leaps_hit": 0.5
+        },
+        "20": {
+          "n": 4.0,
+          "tsla_mean": 0.10122382609666708,
+          "tsla_median": 0.09935457123888003,
+          "tsla_hit": 1.0,
+          "leaps_mean": 0.40966541945306795,
+          "leaps_hit": 1.0
+        },
+        "60": {
+          "n": 4.0,
+          "tsla_mean": 0.28630294864326167,
+          "tsla_median": 0.293603168593098,
+          "tsla_hit": 1.0,
+          "leaps_mean": 0.7617627934546062,
+          "leaps_hit": 0.75
+        },
+        "126": {
+          "n": 4.0,
+          "tsla_mean": 0.36052827366494117,
+          "tsla_median": 0.4368757757881586,
+          "tsla_hit": 1.0,
+          "leaps_mean": 0.9256610249938424,
+          "leaps_hit": 0.75
+        }
+      }
+    },
+    {
+      "name": "leverage_gap_2s",
+      "n": 20,
+      "horizons": {
+        "5": {
+          "n": 20.0,
+          "tsla_mean": 0.03957220078412529,
+          "tsla_median": 0.042087651309299035,
+          "tsla_hit": 0.75,
+          "leaps_mean": 0.06820968004189383,
+          "leaps_hit": 0.7
+        },
+        "20": {
+          "n": 20.0,
+          "tsla_mean": 0.04627308776022486,
+          "tsla_median": 0.061162718481246214,
+          "tsla_hit": 0.65,
+          "leaps_mean": 0.02881291664617781,
+          "leaps_hit": 0.5
+        },
+        "60": {
+          "n": 18.0,
+          "tsla_mean": -0.03410285639100202,
+          "tsla_median": -0.03224260304749288,
+          "tsla_hit": 0.4444444444444444,
+          "leaps_mean": -0.13131733604931878,
+          "leaps_hit": 0.3333333333333333
+        },
+        "126": {
+          "n": 17.0,
+          "tsla_mean": 0.13450114630189933,
+          "tsla_median": 0.05821247401809293,
+          "tsla_hit": 0.5294117647058824,
+          "leaps_mean": 0.027537159853596824,
+          "leaps_hit": 0.4117647058823529
+        }
+      }
+    },
+    {
+      "name": "rsi_oversold_uptrend",
+      "n": 0,
+      "horizons": {
+        "5": {
+          "n": 0.0,
+          "tsla_mean": NaN,
+          "tsla_median": NaN,
+          "tsla_hit": NaN,
+          "leaps_mean": NaN,
+          "leaps_hit": NaN
+        },
+        "20": {
+          "n": 0.0,
+          "tsla_mean": NaN,
+          "tsla_median": NaN,
+          "tsla_hit": NaN,
+          "leaps_mean": NaN,
+          "leaps_hit": NaN
+        },
+        "60": {
+          "n": 0.0,
+          "tsla_mean": NaN,
+          "tsla_median": NaN,
+          "tsla_hit": NaN,
+          "leaps_mean": NaN,
+          "leaps_hit": NaN
+        },
+        "126": {
+          "n": 0.0,
+          "tsla_mean": NaN,
+          "tsla_median": NaN,
+          "tsla_hit": NaN,
+          "leaps_mean": NaN,
+          "leaps_hit": NaN
+        }
+      }
+    },
+    {
+      "name": "cheap_vol_dip",
+      "n": 17,
+      "horizons": {
+        "5": {
+          "n": 17.0,
+          "tsla_mean": 0.0004204834451736603,
+          "tsla_median": 0.009636969347815993,
+          "tsla_hit": 0.6470588235294118,
+          "leaps_mean": -0.00011857702144670596,
+          "leaps_hit": 0.5294117647058824
+        },
+        "20": {
+          "n": 17.0,
+          "tsla_mean": -0.015249526257141736,
+          "tsla_median": -0.0012083796457176277,
+          "tsla_hit": 0.4117647058823529,
+          "leaps_mean": 0.07160954956206218,
+          "leaps_hit": 0.4117647058823529
+        },
+        "60": {
+          "n": 17.0,
+          "tsla_mean": -0.05274238021609024,
+          "tsla_median": -0.06923763277209039,
+          "tsla_hit": 0.29411764705882354,
+          "leaps_mean": -0.06605404778863844,
+          "leaps_hit": 0.17647058823529413
+        },
+        "126": {
+          "n": 16.0,
+          "tsla_mean": -0.09013360919348942,
+          "tsla_median": -0.10969374373541468,
+          "tsla_hit": 0.3125,
+          "leaps_mean": -0.2976481305949945,
+          "leaps_hit": 0.0625
+        }
+      }
+    },
+    {
+      "name": "tandem_5d_dump",
+      "n": 62,
+      "horizons": {
+        "5": {
+          "n": 62.0,
+          "tsla_mean": -0.008944449575942972,
+          "tsla_median": -0.018804820741842476,
+          "tsla_hit": 0.45161290322580644,
+          "leaps_mean": -0.0058532986202807615,
+          "leaps_hit": 0.41935483870967744
+        },
+        "20": {
+          "n": 62.0,
+          "tsla_mean": -0.029100160416702023,
+          "tsla_median": -0.0954046783199613,
+          "tsla_hit": 0.27419354838709675,
+          "leaps_mean": -0.007925433293821749,
+          "leaps_hit": 0.24193548387096775
+        },
+        "60": {
+          "n": 60.0,
+          "tsla_mean": -0.009243813610015058,
+          "tsla_median": -0.02231491535844332,
+          "tsla_hit": 0.48333333333333334,
+          "leaps_mean": 0.03796349692964334,
+          "leaps_hit": 0.4666666666666667
+        },
+        "126": {
+          "n": 60.0,
+          "tsla_mean": 0.12877287351092084,
+          "tsla_median": -0.08488591417097169,
+          "tsla_hit": 0.4666666666666667,
+          "leaps_mean": 0.2137822147382034,
+          "leaps_hit": 0.45
+        }
+      }
+    },
+    {
+      "name": "panic_reversal",
+      "n": 1,
+      "horizons": {
+        "5": {
+          "n": 1.0,
+          "tsla_mean": 0.10222261100750374,
+          "tsla_median": 0.10222261100750374,
+          "tsla_hit": 1.0,
+          "leaps_mean": 0.16997909883011886,
+          "leaps_hit": 1.0
+        },
+        "20": {
+          "n": 1.0,
+          "tsla_mean": 0.009046495824487133,
+          "tsla_median": 0.009046495824487133,
+          "tsla_hit": 1.0,
+          "leaps_mean": -0.19731049104619403,
+          "leaps_hit": 0.0
+        },
+        "60": {
+          "n": 1.0,
+          "tsla_mean": 0.13197119928264978,
+          "tsla_median": 0.13197119928264978,
+          "tsla_hit": 1.0,
+          "leaps_mean": -0.2408230727563635,
+          "leaps_hit": 0.0
+        },
+        "126": {
+          "n": 1.0,
+          "tsla_mean": 0.5416411784826372,
+          "tsla_median": 0.5416411784826372,
+          "tsla_hit": 1.0,
+          "leaps_mean": 0.5892180947369534,
+          "leaps_hit": 1.0
+        }
+      }
+    },
+    {
+      "name": "post_earnings_1_5d",
+      "n": 48,
+      "horizons": {
+        "5": {
+          "n": 48.0,
+          "tsla_mean": 0.009424086673062944,
+          "tsla_median": -0.004546922364690731,
+          "tsla_hit": 0.4791666666666667,
+          "leaps_mean": 0.00045029475528069834,
+          "leaps_hit": 0.4375
+        },
+        "20": {
+          "n": 45.0,
+          "tsla_mean": 0.03715297552889634,
+          "tsla_median": 0.061242086639225146,
+          "tsla_hit": 0.6444444444444445,
+          "leaps_mean": 0.014726964136658598,
+          "leaps_hit": 0.5555555555555556
+        },
+        "60": {
+          "n": 45.0,
+          "tsla_mean": 0.08225966900335917,
+          "tsla_median": -0.004322097065751707,
+          "tsla_hit": 0.4666666666666667,
+          "leaps_mean": 0.11446426940801664,
+          "leaps_hit": 0.3111111111111111
+        },
+        "126": {
+          "n": 42.0,
+          "tsla_mean": 0.15562477014253956,
+          "tsla_median": 0.14354978491731119,
+          "tsla_hit": 0.5714285714285714,
+          "leaps_mean": 0.18757669403252328,
+          "leaps_hit": 0.5714285714285714
+        }
+      }
+    },
+    {
+      "name": "pre_earnings_3d",
+      "n": 29,
+      "horizons": {
+        "5": {
+          "n": 29.0,
+          "tsla_mean": -0.005006715766163505,
+          "tsla_median": -0.032850482146696836,
+          "tsla_hit": 0.3103448275862069,
+          "leaps_mean": 0.04778974481268222,
+          "leaps_hit": 0.3103448275862069
+        },
+        "20": {
+          "n": 28.0,
+          "tsla_mean": 0.02179935777151309,
+          "tsla_median": -0.07037031155981283,
+          "tsla_hit": 0.32142857142857145,
+          "leaps_mean": 0.09346108406202572,
+          "leaps_hit": 0.35714285714285715
+        },
+        "60": {
+          "n": 27.0,
+          "tsla_mean": 0.07683478854170402,
+          "tsla_median": -0.01980194778310862,
+          "tsla_hit": 0.37037037037037035,
+          "leaps_mean": 0.23305857432564311,
+          "leaps_hit": 0.4074074074074074
+        },
+        "126": {
+          "n": 25.0,
+          "tsla_mean": 0.11349959291347958,
+          "tsla_median": 0.032753208967708725,
+          "tsla_hit": 0.52,
+          "leaps_mean": 0.1954940431475745,
+          "leaps_hit": 0.52
+        }
+      }
+    },
+    {
+      "name": "delivery_window",
+      "n": 81,
+      "horizons": {
+        "5": {
+          "n": 81.0,
+          "tsla_mean": -0.0037791571370415873,
+          "tsla_median": -0.008069499020312731,
+          "tsla_hit": 0.3950617283950617,
+          "leaps_mean": -0.008540159380161378,
+          "leaps_hit": 0.4074074074074074
+        },
+        "20": {
+          "n": 81.0,
+          "tsla_mean": -0.006989794628202351,
+          "tsla_median": -0.03711737734555953,
+          "tsla_hit": 0.4567901234567901,
+          "leaps_mean": 0.004043905345853451,
+          "leaps_hit": 0.43209876543209874
+        },
+        "60": {
+          "n": 76.0,
+          "tsla_mean": 0.11062392190283866,
+          "tsla_median": 0.06871981993612974,
+          "tsla_hit": 0.631578947368421,
+          "leaps_mean": 0.2407157213267404,
+          "leaps_hit": 0.5657894736842105
+        },
+        "126": {
+          "n": 71.0,
+          "tsla_mean": 0.2075673102354749,
+          "tsla_median": 0.0358887301756079,
+          "tsla_hit": 0.5211267605633803,
+          "leaps_mean": 0.3782929248934609,
+          "leaps_hit": 0.5774647887323944
+        }
+      }
+    },
+    {
+      "name": "opex",
+      "n": 46,
+      "horizons": {
+        "5": {
+          "n": 46.0,
+          "tsla_mean": 0.005858335032052703,
+          "tsla_median": -0.003007516731761861,
+          "tsla_hit": 0.4782608695652174,
+          "leaps_mean": 0.02749365426582799,
+          "leaps_hit": 0.5
+        },
+        "20": {
+          "n": 46.0,
+          "tsla_mean": 0.027657553723822788,
+          "tsla_median": -0.016696048231652882,
+          "tsla_hit": 0.4782608695652174,
+          "leaps_mean": 0.09090752980630139,
+          "leaps_hit": 0.4318181818181818
+        },
+        "60": {
+          "n": 45.0,
+          "tsla_mean": 0.07845372020556145,
+          "tsla_median": 0.03814562629896012,
+          "tsla_hit": 0.5333333333333333,
+          "leaps_mean": 0.23539051841713593,
+          "leaps_hit": 0.5581395348837209
+        },
+        "126": {
+          "n": 41.0,
+          "tsla_mean": 0.16489905669074956,
+          "tsla_median": 0.11387849272313333,
+          "tsla_hit": 0.6097560975609756,
+          "leaps_mean": 0.3530405081873669,
+          "leaps_hit": 0.5128205128205128
+        }
+      }
+    },
+    {
+      "name": "quality_washout",
+      "n": 11,
+      "horizons": {
+        "5": {
+          "n": 11.0,
+          "tsla_mean": 0.030102954747120162,
+          "tsla_median": 0.027430684782811188,
+          "tsla_hit": 0.7272727272727273,
+          "leaps_mean": 0.055251565318426385,
+          "leaps_hit": 0.6363636363636364
+        },
+        "20": {
+          "n": 11.0,
+          "tsla_mean": 0.10813855311695902,
+          "tsla_median": 0.16223849628355103,
+          "tsla_hit": 0.8181818181818182,
+          "leaps_mean": 0.19839008201352026,
+          "leaps_hit": 0.7272727272727273
+        },
+        "60": {
+          "n": 11.0,
+          "tsla_mean": -0.02388572977533431,
+          "tsla_median": -0.042965226337974616,
+          "tsla_hit": 0.45454545454545453,
+          "leaps_mean": -0.2224131894230124,
+          "leaps_hit": 0.0
+        },
+        "126": {
+          "n": 11.0,
+          "tsla_mean": 0.016152479081824045,
+          "tsla_median": 0.020395177697421385,
+          "tsla_hit": 0.7272727272727273,
+          "leaps_mean": -0.18682829237386314,
+          "leaps_hit": 0.09090909090909091
+        }
+      }
+    }
+  ],
+  "algorithms": [
+    {
+      "name": "leverage_gap_only",
+      "title": "2x path gap only",
+      "thesis": "Buy when TSLL's 10-day path is at least 2\u03c3 cheap versus a perfect daily-reset 2\u00d7 Tesla path. Ignores tandem and RSI.",
+      "metrics": {
+        "total_return": 1.169701176094554,
+        "cagr": 0.2123889866060784,
+        "max_drawdown": -0.4363792526203478,
+        "ann_vol": 0.3080213140584937,
+        "sharpe": 0.7782316899687404,
+        "trade_count": 12.0,
+        "win_rate": 0.5,
+        "avg_win": 0.2966363275021165,
+        "avg_loss": -0.09789817985791734,
+        "profit_factor": 3.0300494649914227,
+        "avg_hold_bars": 6.666666666666667,
+        "calmar": 0.4867073430524845
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2023-01-30",
+          "exit_date": "2023-02-27",
+          "spot_entry": 178.05,
+          "spot_exit": 202.03,
+          "strike": 193.4,
+          "premium_in": 72.16,
+          "premium_out": 79.18,
+          "bars": 19,
+          "net_return": 0.0863,
+          "reason": "rule exit",
+          "iv_in": 0.879
+        },
+        {
+          "entry_date": "2023-05-31",
+          "exit_date": "2023-06-21",
+          "spot_entry": 199.78,
+          "spot_exit": 275.13,
+          "strike": 186.66,
+          "premium_in": 57.08,
+          "premium_out": 116.74,
+          "bars": 14,
+          "net_return": 1.0249,
+          "reason": "take-profit 99.0%",
+          "iv_in": 0.481
+        },
+        {
+          "entry_date": "2024-08-07",
+          "exit_date": "2024-08-08",
+          "spot_entry": 200.77,
+          "spot_exit": 195.7,
+          "strike": 198.24,
+          "premium_in": 72.44,
+          "premium_out": 67.09,
+          "bars": 1,
+          "net_return": -0.0831,
+          "reason": "rule exit",
+          "iv_in": 0.705
+        },
+        {
+          "entry_date": "2025-01-06",
+          "exit_date": "2025-01-08",
+          "spot_entry": 423.2,
+          "spot_exit": 392.95,
+          "strike": 442.76,
+          "premium_in": 165.61,
+          "premium_out": 142.16,
+          "bars": 2,
+          "net_return": -0.1502,
+          "reason": "rule exit",
+          "iv_in": 0.82
+        },
+        {
+          "entry_date": "2025-01-10",
+          "exit_date": "2025-01-29",
+          "spot_entry": 391.4,
+          "spot_exit": 395.21,
+          "strike": 406.08,
+          "premium_in": 151.77,
+          "premium_out": 130.09,
+          "bars": 12,
+          "net_return": -0.1514,
+          "reason": "rule exit",
+          "iv_in": 0.806
+        },
+        {
+          "entry_date": "2025-03-17",
+          "exit_date": "2025-03-19",
+          "spot_entry": 245.06,
+          "spot_exit": 231.61,
+          "strike": 250.99,
+          "premium_in": 93.57,
+          "premium_out": 84.82,
+          "bars": 2,
+          "net_return": -0.1026,
+          "reason": "rule exit",
+          "iv_in": 0.782
+        },
+        {
+          "entry_date": "2025-04-28",
+          "exit_date": "2025-04-29",
+          "spot_entry": 288.98,
+          "spot_exit": 285.5,
+          "strike": 367.07,
+          "premium_in": 128.24,
+          "premium_out": 125.47,
+          "bars": 1,
+          "net_return": -0.0314,
+          "reason": "rule exit",
+          "iv_in": 1.07
+        },
+        {
+          "entry_date": "2025-08-07",
+          "exit_date": "2025-08-12",
+          "spot_entry": 319.79,
+          "spot_exit": 345.0,
+          "strike": 300.8,
+          "premium_in": 98.09,
+          "premium_out": 115.83,
+          "bars": 3,
+          "net_return": 0.169,
+          "reason": "rule exit",
+          "iv_in": 0.536
+        },
+        {
+          "entry_date": "2025-11-21",
+          "exit_date": "2025-12-16",
+          "spot_entry": 402.32,
+          "spot_exit": 472.21,
+          "strike": 379.3,
+          "premium_in": 125.34,
+          "premium_out": 162.08,
+          "bars": 16,
+          "net_return": 0.2803,
+          "reason": "rule exit",
+          "iv_in": 0.55
+        },
+        {
+          "entry_date": "2026-05-04",
+          "exit_date": "2026-05-07",
+          "spot_entry": 390.23,
+          "spot_exit": 407.48,
+          "strike": 363.86,
+          "premium_in": 102.05,
+          "premium_out": 113.5,
+          "bars": 3,
+          "net_return": 0.1011,
+          "reason": "rule exit",
+          "iv_in": 0.422
+        },
+        {
+          "entry_date": "2026-06-29",
+          "exit_date": "2026-06-30",
+          "spot_entry": 381.79,
+          "spot_exit": 406.0,
+          "strike": 359.98,
+          "premium_in": 119.01,
+          "premium_out": 134.43,
+          "bars": 1,
+          "net_return": 0.1183,
+          "reason": "rule exit",
+          "iv_in": 0.55
+        },
+        {
+          "entry_date": "2026-07-06",
+          "exit_date": "2026-07-14",
+          "spot_entry": 397.5,
+          "spot_exit": 399.05,
+          "strike": 379.83,
+          "premium_in": 131.85,
+          "premium_out": 124.02,
+          "bars": 6,
+          "net_return": -0.0688,
+          "reason": "rule exit",
+          "iv_in": 0.609
+        }
+      ]
+    },
+    {
+      "name": "dislocation_leaps",
+      "title": "Derivative dislocation LEAPS",
+      "thesis": "Buy 18-month calls when TSLL is unusually cheap versus Tesla, its trend, and the tandem basket, on a significant down bar, and not inside three days of earnings.",
+      "metrics": {
+        "total_return": 0.6909854791724928,
+        "cagr": 0.13952632840255874,
+        "max_drawdown": -0.26373467193430233,
+        "ann_vol": 0.3049497618517128,
+        "sharpe": 0.5574393942817877,
+        "trade_count": 3.0,
+        "win_rate": 1.0,
+        "avg_win": 0.1927816140035387,
+        "avg_loss": 0.0,
+        "profit_factor": Infinity,
+        "avg_hold_bars": 9.666666666666666,
+        "calmar": 0.5290405215940491
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2024-04-03",
+          "exit_date": "2024-04-09",
+          "spot_entry": 164.02,
+          "spot_exit": 172.91,
+          "strike": 153.24,
+          "premium_in": 46.79,
+          "premium_out": 54.95,
+          "bars": 4,
+          "net_return": 0.1627,
+          "reason": "rule exit",
+          "iv_in": 0.48
+        },
+        {
+          "entry_date": "2024-04-16",
+          "exit_date": "2024-04-25",
+          "spot_entry": 156.74,
+          "spot_exit": 158.96,
+          "strike": 146.66,
+          "premium_in": 45.77,
+          "premium_out": 52.74,
+          "bars": 7,
+          "net_return": 0.1409,
+          "reason": "rule exit",
+          "iv_in": 0.497
+        },
+        {
+          "entry_date": "2025-11-14",
+          "exit_date": "2025-12-11",
+          "spot_entry": 386.3,
+          "spot_exit": 448.95,
+          "strike": 364.53,
+          "premium_in": 121.02,
+          "premium_out": 155.81,
+          "bars": 18,
+          "net_return": 0.2747,
+          "reason": "rule exit",
+          "iv_in": 0.555
+        }
+      ]
+    },
+    {
+      "name": "panic_reversal",
+      "title": "Panic-volume failed breakdown",
+      "thesis": "Yesterday was a significant down day on a volume spike; today holds above that low and the dislocation score is still negative. Wait one day so you are not catching the falling knife.",
+      "metrics": {
+        "total_return": 0.2822966888278795,
+        "cagr": 0.06377580188174559,
+        "max_drawdown": 0.0,
+        "ann_vol": 0.08546603417941188,
+        "sharpe": 0.7669624632887322,
+        "trade_count": 1.0,
+        "win_rate": 1.0,
+        "avg_win": 0.2822966888278795,
+        "avg_loss": 0.0,
+        "profit_factor": Infinity,
+        "avg_hold_bars": 2.0,
+        "calmar": null
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2025-06-09",
+          "exit_date": "2025-06-11",
+          "spot_entry": 285.96,
+          "spot_exit": 334.4,
+          "strike": 302.35,
+          "premium_in": 113.12,
+          "premium_out": 146.51,
+          "bars": 2,
+          "net_return": 0.2823,
+          "reason": "rule exit",
+          "iv_in": 0.838
+        }
+      ]
+    },
+    {
+      "name": "oversold_uptrend",
+      "title": "RSI oversold in a 200-day uptrend",
+      "thesis": "Classic long-term call timing: RSI(14) at or under 30 while Tesla is still above its 200-day average.",
+      "metrics": {
+        "total_return": 0.0,
+        "cagr": 0.0,
+        "max_drawdown": 0.0,
+        "ann_vol": 0.0,
+        "sharpe": null,
+        "trade_count": 0.0,
+        "win_rate": 0.0,
+        "avg_win": 0.0,
+        "avg_loss": 0.0,
+        "profit_factor": 0.0,
+        "avg_hold_bars": 0.0,
+        "calmar": null
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": []
+    },
+    {
+      "name": "confirmed_gap",
+      "title": "Confirmed 2x-gap (down bar or failed breakdown)",
+      "thesis": "Buy when the TSLL 2\u00d7 path gap is at least 1.75\u03c3 cheap and the same session is a significant down bar or a next-day failed breakdown. A tighter, confirmed version of the raw gap rule.",
+      "metrics": {
+        "total_return": -0.06879932293536728,
+        "cagr": -0.017566942552393106,
+        "max_drawdown": -0.17510188184797815,
+        "ann_vol": 0.09577945892287944,
+        "sharpe": -0.1380527468228986,
+        "trade_count": 1.0,
+        "win_rate": 0.0,
+        "avg_win": 0.0,
+        "avg_loss": -0.06879932293536728,
+        "profit_factor": 0.0,
+        "avg_hold_bars": 6.0,
+        "calmar": -0.10032412197399777
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2026-07-06",
+          "exit_date": "2026-07-14",
+          "spot_entry": 397.5,
+          "spot_exit": 399.05,
+          "strike": 379.83,
+          "premium_in": 131.85,
+          "premium_out": 124.02,
+          "bars": 6,
+          "net_return": -0.0688,
+          "reason": "rule exit",
+          "iv_in": 0.609
+        }
+      ]
+    },
+    {
+      "name": "quality_washout",
+      "title": "Quality washout (score or RSI, vol not rich)",
+      "thesis": "Buy when either the dislocation score is \u2264 \u22121.25 or RSI \u2264 32, 60-day vol is not in the top 30% of the past year, and the 200-day trend is intact. Hold about 20 sessions \u2014 the event study edge faded by 60 days.",
+      "metrics": {
+        "total_return": -0.0866485975223964,
+        "cagr": -0.022283227812084805,
+        "max_drawdown": -0.6147883356396457,
+        "ann_vol": 0.3382937313589765,
+        "sharpe": 0.09166156129463249,
+        "trade_count": 3.0,
+        "win_rate": 0.3333333333333333,
+        "avg_win": 0.7086470582171966,
+        "avg_loss": -0.24722144630997006,
+        "profit_factor": 1.433223267630034,
+        "avg_hold_bars": 20.0,
+        "calmar": -0.03624536530755843
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2023-08-17",
+          "exit_date": "2023-09-18",
+          "spot_entry": 226.06,
+          "spot_exit": 271.16,
+          "strike": 210.86,
+          "premium_in": 61.89,
+          "premium_out": 106.81,
+          "bars": 21,
+          "net_return": 0.7086,
+          "reason": "time-stop 20 bars",
+          "iv_in": 0.451
+        },
+        {
+          "entry_date": "2025-02-12",
+          "exit_date": "2025-03-11",
+          "spot_entry": 329.94,
+          "spot_exit": 225.31,
+          "strike": 314.15,
+          "premium_in": 107.95,
+          "premium_out": 62.54,
+          "bars": 18,
+          "net_return": -0.4265,
+          "reason": "stop -45.2%",
+          "iv_in": 0.595
+        },
+        {
+          "entry_date": "2025-11-12",
+          "exit_date": "2025-12-12",
+          "spot_entry": 442.15,
+          "spot_exit": 448.09,
+          "strike": 415.02,
+          "premium_in": 133.38,
+          "premium_out": 125.57,
+          "bars": 21,
+          "net_return": -0.068,
+          "reason": "time-stop 20 bars",
+          "iv_in": 0.523
+        }
+      ]
+    },
+    {
+      "name": "post_earnings_hold",
+      "title": "Post-earnings IV-crush hold",
+      "thesis": "Buy one to five sessions after the after-close print if Tesla is still above the 100-day and did not print a significant down day. Captures the vol crush plus residual trend.",
+      "metrics": {
+        "total_return": -0.27274394959657944,
+        "cagr": -0.07613153278702,
+        "max_drawdown": -0.6334702758749204,
+        "ann_vol": 0.5442873656782821,
+        "sharpe": 0.11348460536132826,
+        "trade_count": 7.0,
+        "win_rate": 0.5714285714285714,
+        "avg_win": 0.44404714328511496,
+        "avg_loss": -0.43312014822525063,
+        "profit_factor": 1.3669714053698916,
+        "avg_hold_bars": 28.0,
+        "calmar": -0.12018169705258953
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2023-07-24",
+          "exit_date": "2023-08-18",
+          "spot_entry": 255.85,
+          "spot_exit": 214.12,
+          "strike": 239.94,
+          "premium_in": 76.58,
+          "premium_out": 41.53,
+          "bars": 19,
+          "net_return": -0.4632,
+          "reason": "stop -41.5%",
+          "iv_in": 0.516
+        },
+        {
+          "entry_date": "2024-07-26",
+          "exit_date": "2024-09-24",
+          "spot_entry": 221.19,
+          "spot_exit": 254.08,
+          "strike": 216.47,
+          "premium_in": 78.38,
+          "premium_out": 95.79,
+          "bars": 41,
+          "net_return": 0.2099,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.682
+        },
+        {
+          "entry_date": "2024-10-25",
+          "exit_date": "2024-11-12",
+          "spot_entry": 256.01,
+          "spot_exit": 342.74,
+          "strike": 256.16,
+          "premium_in": 94.55,
+          "premium_out": 171.04,
+          "bars": 12,
+          "net_return": 0.7909,
+          "reason": "take-profit 84.3%",
+          "iv_in": 0.735
+        },
+        {
+          "entry_date": "2025-01-31",
+          "exit_date": "2025-02-12",
+          "spot_entry": 401.53,
+          "spot_exit": 329.94,
+          "strike": 391.2,
+          "premium_in": 140.86,
+          "premium_out": 81.24,
+          "bars": 8,
+          "net_return": -0.429,
+          "reason": "stop -43.0%",
+          "iv_in": 0.67
+        },
+        {
+          "entry_date": "2025-07-28",
+          "exit_date": "2025-09-24",
+          "spot_entry": 318.45,
+          "spot_exit": 429.83,
+          "strike": 301.95,
+          "premium_in": 102.31,
+          "premium_out": 172.39,
+          "bars": 41,
+          "net_return": 0.6681,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.578
+        },
+        {
+          "entry_date": "2025-10-24",
+          "exit_date": "2025-12-23",
+          "spot_entry": 446.83,
+          "spot_exit": 489.4,
+          "strike": 418.43,
+          "premium_in": 131.71,
+          "premium_out": 147.31,
+          "bars": 41,
+          "net_return": 0.1073,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.504
+        },
+        {
+          "entry_date": "2026-02-02",
+          "exit_date": "2026-03-23",
+          "spot_entry": 421.29,
+          "spot_exit": 373.09,
+          "strike": 392.82,
+          "premium_in": 110.31,
+          "premium_out": 66.05,
+          "bars": 34,
+          "net_return": -0.4072,
+          "reason": "stop -44.3%",
+          "iv_in": 0.423
+        }
+      ]
+    },
+    {
+      "name": "cheap_vol_trend_dip",
+      "title": "Cheap-vol dip in the long trend",
+      "thesis": "Buy when 60-day realized vol is in its lower 40th percentile, Tesla is below the 50-day but still above the 200-day, and RSI is at or under 40. Avoids paying up for panic vol.",
+      "metrics": {
+        "total_return": -0.5410270680968112,
+        "cagr": -0.17603790097059024,
+        "max_drawdown": -0.6263488663859706,
+        "ann_vol": 0.3698753658297137,
+        "sharpe": -0.348793944490805,
+        "trade_count": 4.0,
+        "win_rate": 0.5,
+        "avg_win": 0.1710965218707461,
+        "avg_loss": -0.4203399801959423,
+        "profit_factor": 0.4070431791688935,
+        "avg_hold_bars": 20.25,
+        "calmar": -0.2810540745229219
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2023-08-10",
+          "exit_date": "2023-08-30",
+          "spot_entry": 245.4,
+          "spot_exit": 254.2,
+          "strike": 229.65,
+          "premium_in": 71.77,
+          "premium_out": 79.96,
+          "bars": 14,
+          "net_return": 0.103,
+          "reason": "rule exit",
+          "iv_in": 0.498
+        },
+        {
+          "entry_date": "2025-02-11",
+          "exit_date": "2025-03-07",
+          "spot_entry": 345.8,
+          "spot_exit": 259.32,
+          "strike": 329.1,
+          "premium_in": 112.94,
+          "premium_out": 64.46,
+          "bars": 17,
+          "net_return": -0.4349,
+          "reason": "stop -40.4%",
+          "iv_in": 0.594
+        },
+        {
+          "entry_date": "2025-11-21",
+          "exit_date": "2025-12-04",
+          "spot_entry": 402.32,
+          "spot_exit": 449.94,
+          "strike": 379.3,
+          "premium_in": 125.34,
+          "premium_out": 156.88,
+          "bars": 8,
+          "net_return": 0.2392,
+          "reason": "rule exit",
+          "iv_in": 0.55
+        },
+        {
+          "entry_date": "2026-01-21",
+          "exit_date": "2026-03-23",
+          "spot_entry": 421.66,
+          "spot_exit": 373.09,
+          "strike": 393.22,
+          "premium_in": 108.7,
+          "premium_out": 65.24,
+          "bars": 42,
+          "net_return": -0.4058,
+          "reason": "stop -44.2%",
+          "iv_in": 0.413
+        }
+      ]
+    },
+    {
+      "name": "tandem_washout",
+      "title": "Tandem-sector washout",
+      "thesis": "Buy when QQQ/ARKK/RKLB have a 1.5\u03c3 five-day dump, TSLL is not rich versus Tesla, and the 200-day trend is intact. The stock was sold with the group, not on a Tesla-specific break.",
+      "metrics": {
+        "total_return": -0.5700450374626487,
+        "cagr": -0.18930998262529553,
+        "max_drawdown": -0.6253080117936112,
+        "ann_vol": 0.22764859654571845,
+        "sharpe": -0.8097589301973783,
+        "trade_count": 7.0,
+        "win_rate": 0.2857142857142857,
+        "avg_win": 0.02113064451643576,
+        "avg_loss": -0.1565531953824224,
+        "profit_factor": 0.0539896856523908,
+        "avg_hold_bars": 7.0,
+        "calmar": -0.3027467728780342
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2023-09-22",
+          "exit_date": "2023-09-28",
+          "spot_entry": 257.4,
+          "spot_exit": 240.02,
+          "strike": 243.28,
+          "premium_in": 81.36,
+          "premium_out": 65.17,
+          "bars": 4,
+          "net_return": -0.207,
+          "reason": "rule exit",
+          "iv_in": 0.563
+        },
+        {
+          "entry_date": "2023-10-16",
+          "exit_date": "2023-10-19",
+          "spot_entry": 250.05,
+          "spot_exit": 225.95,
+          "strike": 233.25,
+          "premium_in": 68.64,
+          "premium_out": 59.67,
+          "bars": 3,
+          "net_return": -0.1393,
+          "reason": "rule exit",
+          "iv_in": 0.453
+        },
+        {
+          "entry_date": "2024-07-25",
+          "exit_date": "2024-07-26",
+          "spot_entry": 216.8,
+          "spot_exit": 221.19,
+          "strike": 212.68,
+          "premium_in": 77.22,
+          "premium_out": 79.67,
+          "bars": 1,
+          "net_return": 0.0214,
+          "reason": "rule exit",
+          "iv_in": 0.688
+        },
+        {
+          "entry_date": "2025-02-24",
+          "exit_date": "2025-03-05",
+          "spot_entry": 338.14,
+          "spot_exit": 272.92,
+          "strike": 320.58,
+          "premium_in": 108.57,
+          "premium_out": 75.05,
+          "bars": 7,
+          "net_return": -0.3157,
+          "reason": "rule exit",
+          "iv_in": 0.577
+        },
+        {
+          "entry_date": "2025-07-07",
+          "exit_date": "2025-08-11",
+          "spot_entry": 291.37,
+          "spot_exit": 335.0,
+          "strike": 291.77,
+          "premium_in": 107.75,
+          "premium_out": 111.1,
+          "bars": 25,
+          "net_return": 0.0209,
+          "reason": "rule exit",
+          "iv_in": 0.737
+        },
+        {
+          "entry_date": "2025-08-13",
+          "exit_date": "2025-08-19",
+          "spot_entry": 341.5,
+          "spot_exit": 335.79,
+          "strike": 320.91,
+          "premium_in": 104.0,
+          "premium_out": 99.31,
+          "bars": 4,
+          "net_return": -0.0546,
+          "reason": "rule exit",
+          "iv_in": 0.53
+        },
+        {
+          "entry_date": "2026-01-14",
+          "exit_date": "2026-01-22",
+          "spot_entry": 442.81,
+          "spot_exit": 435.16,
+          "strike": 412.88,
+          "premium_in": 117.36,
+          "premium_out": 110.7,
+          "bars": 5,
+          "net_return": -0.0662,
+          "reason": "rule exit",
+          "iv_in": 0.43
+        }
+      ]
+    },
+    {
+      "name": "always_in_leaps",
+      "title": "Always-in rolled LEAPS (baseline)",
+      "thesis": "Always hold an 18-month 0.70-delta call and roll when tenor falls below nine months. No entry timing \u2014 the benchmark the other algorithms must beat.",
+      "metrics": {
+        "total_return": -0.7248305506726453,
+        "cagr": -0.27445722557012797,
+        "max_drawdown": -0.9418871233162036,
+        "ann_vol": 1.773563713057217,
+        "sharpe": 0.5845155163336092,
+        "trade_count": 4.0,
+        "win_rate": 0.25,
+        "avg_win": 1.5320807355660633,
+        "avg_loss": -0.46820687274317,
+        "profit_factor": 1.0907434475062836,
+        "avg_hold_bars": 243.75,
+        "calmar": -0.29139078216062325
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2022-09-21",
+          "exit_date": "2023-10-25",
+          "spot_entry": 308.29,
+          "spot_exit": 215.88,
+          "strike": 287.61,
+          "premium_in": 77.82,
+          "premium_out": 19.73,
+          "bars": 275,
+          "net_return": -0.749,
+          "reason": "roll",
+          "iv_in": 0.401
+        },
+        {
+          "entry_date": "2023-10-26",
+          "exit_date": "2024-11-29",
+          "spot_entry": 211.32,
+          "spot_exit": 336.08,
+          "strike": 198.41,
+          "premium_in": 63.9,
+          "premium_out": 163.44,
+          "bars": 275,
+          "net_return": 1.5321,
+          "reason": "roll",
+          "iv_in": 0.524
+        },
+        {
+          "entry_date": "2024-12-02",
+          "exit_date": "2026-01-08",
+          "spot_entry": 352.38,
+          "spot_exit": 427.89,
+          "strike": 359.33,
+          "premium_in": 133.78,
+          "premium_out": 107.13,
+          "bars": 275,
+          "net_return": -0.2072,
+          "reason": "roll",
+          "iv_in": 0.774
+        },
+        {
+          "entry_date": "2026-01-09",
+          "exit_date": "2026-08-17",
+          "spot_entry": 435.95,
+          "spot_exit": 340.89,
+          "strike": 406.55,
+          "premium_in": 118.05,
+          "premium_out": 65.11,
+          "bars": 150,
+          "net_return": -0.4485,
+          "reason": "end of sample",
+          "iv_in": 0.444
+        }
+      ]
+    },
+    {
+      "name": "opex_drift",
+      "title": "Monthly options-expiry drift",
+      "thesis": "Buy on monthly options expiration (third Friday) when it is not inside three days of earnings. Event study showed above-average 20- and 60-day modeled LEAPS returns after opex.",
+      "metrics": {
+        "total_return": -0.7841910350785759,
+        "cagr": -0.31699479219651605,
+        "max_drawdown": -0.8576330135313128,
+        "ann_vol": 1.1896116511754988,
+        "sharpe": 0.21121620986847728,
+        "trade_count": 23.0,
+        "win_rate": 0.43478260869565216,
+        "avg_win": 0.551336790315928,
+        "avg_loss": -0.34035475417738714,
+        "profit_factor": 1.2460681630405788,
+        "avg_hold_bars": 31.0,
+        "calmar": -0.36961589303947934
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2022-10-24",
+          "exit_date": "2022-12-14",
+          "spot_entry": 205.82,
+          "spot_exit": 159.25,
+          "strike": 197.46,
+          "premium_in": 69.21,
+          "premium_out": 39.39,
+          "bars": 36,
+          "net_return": -0.4366,
+          "reason": "stop -41.4%",
+          "iv_in": 0.623
+        },
+        {
+          "entry_date": "2022-12-19",
+          "exit_date": "2022-12-28",
+          "spot_entry": 154.0,
+          "spot_exit": 110.35,
+          "strike": 149.36,
+          "premium_in": 53.43,
+          "premium_out": 29.81,
+          "bars": 6,
+          "net_return": -0.4477,
+          "reason": "stop -46.1%",
+          "iv_in": 0.657
+        },
+        {
+          "entry_date": "2023-01-23",
+          "exit_date": "2023-02-09",
+          "spot_entry": 135.87,
+          "spot_exit": 207.78,
+          "strike": 145.35,
+          "premium_in": 54.35,
+          "premium_out": 104.29,
+          "bars": 13,
+          "net_return": 0.8999,
+          "reason": "take-profit 82.3%",
+          "iv_in": 0.856
+        },
+        {
+          "entry_date": "2023-02-21",
+          "exit_date": "2023-04-10",
+          "spot_entry": 204.99,
+          "spot_exit": 179.94,
+          "strike": 215.57,
+          "premium_in": 80.65,
+          "premium_out": 44.2,
+          "bars": 33,
+          "net_return": -0.4574,
+          "reason": "stop -41.1%",
+          "iv_in": 0.829
+        },
+        {
+          "entry_date": "2023-04-24",
+          "exit_date": "2023-06-09",
+          "spot_entry": 164.65,
+          "spot_exit": 249.07,
+          "strike": 156.39,
+          "premium_in": 53.32,
+          "premium_out": 112.04,
+          "bars": 33,
+          "net_return": 1.0801,
+          "reason": "take-profit 86.2%",
+          "iv_in": 0.585
+        },
+        {
+          "entry_date": "2023-06-20",
+          "exit_date": "2023-08-17",
+          "spot_entry": 261.5,
+          "spot_exit": 226.06,
+          "strike": 243.98,
+          "premium_in": 72.31,
+          "premium_out": 46.13,
+          "bars": 41,
+          "net_return": -0.3684,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.458
+        },
+        {
+          "entry_date": "2023-08-21",
+          "exit_date": "2023-10-18",
+          "spot_entry": 221.55,
+          "spot_exit": 252.7,
+          "strike": 207.0,
+          "premium_in": 63.31,
+          "premium_out": 82.82,
+          "bars": 41,
+          "net_return": 0.295,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.481
+        },
+        {
+          "entry_date": "2023-10-23",
+          "exit_date": "2023-12-20",
+          "spot_entry": 210.0,
+          "spot_exit": 256.41,
+          "strike": 197.07,
+          "premium_in": 63.21,
+          "premium_out": 89.24,
+          "bars": 41,
+          "net_return": 0.3976,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.521
+        },
+        {
+          "entry_date": "2024-01-22",
+          "exit_date": "2024-03-15",
+          "spot_entry": 212.26,
+          "spot_exit": 163.16,
+          "strike": 198.16,
+          "premium_in": 52.27,
+          "premium_out": 28.17,
+          "bars": 38,
+          "net_return": -0.4663,
+          "reason": "stop -43.1%",
+          "iv_in": 0.387
+        },
+        {
+          "entry_date": "2024-03-18",
+          "exit_date": "2024-04-23",
+          "spot_entry": 170.02,
+          "spot_exit": 143.33,
+          "strike": 159.3,
+          "premium_in": 50.43,
+          "premium_out": 29.73,
+          "bars": 25,
+          "net_return": -0.4163,
+          "reason": "stop -42.9%",
+          "iv_in": 0.509
+        },
+        {
+          "entry_date": "2024-05-20",
+          "exit_date": "2024-07-08",
+          "spot_entry": 177.56,
+          "spot_exit": 247.71,
+          "strike": 172.5,
+          "premium_in": 61.86,
+          "premium_out": 110.15,
+          "bars": 32,
+          "net_return": 0.7627,
+          "reason": "take-profit 83.1%",
+          "iv_in": 0.662
+        },
+        {
+          "entry_date": "2024-07-22",
+          "exit_date": "2024-09-18",
+          "spot_entry": 244.21,
+          "spot_exit": 230.09,
+          "strike": 236.59,
+          "premium_in": 84.48,
+          "premium_out": 70.09,
+          "bars": 41,
+          "net_return": -0.1787,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.654
+        },
+        {
+          "entry_date": "2024-09-23",
+          "exit_date": "2024-10-24",
+          "spot_entry": 242.61,
+          "spot_exit": 244.68,
+          "strike": 234.75,
+          "premium_in": 83.65,
+          "premium_out": 92.11,
+          "bars": 23,
+          "net_return": 0.0901,
+          "reason": "stop -42.3%",
+          "iv_in": 0.65
+        },
+        {
+          "entry_date": "2024-11-18",
+          "exit_date": "2025-01-21",
+          "spot_entry": 340.73,
+          "spot_exit": 432.64,
+          "strike": 367.25,
+          "premium_in": 137.19,
+          "premium_out": 185.38,
+          "bars": 41,
+          "net_return": 0.3378,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.868
+        },
+        {
+          "entry_date": "2025-02-24",
+          "exit_date": "2025-03-11",
+          "spot_entry": 338.14,
+          "spot_exit": 225.31,
+          "strike": 320.58,
+          "premium_in": 108.57,
+          "premium_out": 61.8,
+          "bars": 11,
+          "net_return": -0.4365,
+          "reason": "stop -46.2%",
+          "iv_in": 0.577
+        },
+        {
+          "entry_date": "2025-03-24",
+          "exit_date": "2025-05-21",
+          "spot_entry": 258.08,
+          "spot_exit": 344.43,
+          "strike": 277.79,
+          "premium_in": 103.79,
+          "premium_out": 152.12,
+          "bars": 41,
+          "net_return": 0.451,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.866
+        },
+        {
+          "entry_date": "2025-06-23",
+          "exit_date": "2025-07-25",
+          "spot_entry": 327.54,
+          "spot_exit": 308.74,
+          "strike": 344.54,
+          "premium_in": 128.9,
+          "premium_out": 78.14,
+          "bars": 23,
+          "net_return": -0.3998,
+          "reason": "stop -42.0%",
+          "iv_in": 0.829
+        },
+        {
+          "entry_date": "2025-08-18",
+          "exit_date": "2025-10-02",
+          "spot_entry": 329.62,
+          "spot_exit": 470.54,
+          "strike": 309.62,
+          "premium_in": 100.03,
+          "premium_out": 205.38,
+          "bars": 32,
+          "net_return": 1.0327,
+          "reason": "take-profit 91.7%",
+          "iv_in": 0.527
+        },
+        {
+          "entry_date": "2025-10-20",
+          "exit_date": "2025-12-17",
+          "spot_entry": 443.87,
+          "spot_exit": 488.22,
+          "strike": 416.03,
+          "premium_in": 132.12,
+          "premium_out": 155.66,
+          "bars": 41,
+          "net_return": 0.1665,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.512
+        },
+        {
+          "entry_date": "2025-12-22",
+          "exit_date": "2026-01-21",
+          "spot_entry": 489.88,
+          "spot_exit": 421.66,
+          "strike": 457.27,
+          "premium_in": 137.22,
+          "premium_out": 80.11,
+          "bars": 19,
+          "net_return": -0.422,
+          "reason": "stop -44.0%",
+          "iv_in": 0.467
+        },
+        {
+          "entry_date": "2026-02-23",
+          "exit_date": "2026-04-22",
+          "spot_entry": 407.29,
+          "spot_exit": 387.57,
+          "strike": 380.29,
+          "premium_in": 99.88,
+          "premium_out": 94.86,
+          "bars": 41,
+          "net_return": -0.0598,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.385
+        },
+        {
+          "entry_date": "2026-05-18",
+          "exit_date": "2026-07-17",
+          "spot_entry": 419.27,
+          "spot_exit": 381.78,
+          "strike": 390.99,
+          "premium_in": 113.4,
+          "premium_out": 104.06,
+          "bars": 41,
+          "net_return": -0.0915,
+          "reason": "time-stop 40 bars",
+          "iv_in": 0.443
+        },
+        {
+          "entry_date": "2026-07-20",
+          "exit_date": "2026-08-17",
+          "spot_entry": 386.05,
+          "spot_exit": 340.89,
+          "strike": 364.89,
+          "premium_in": 122.07,
+          "premium_out": 92.34,
+          "bars": 20,
+          "net_return": -0.2436,
+          "reason": "end of sample",
+          "iv_in": 0.563
+        }
+      ]
+    },
+    {
+      "name": "delivery_cycle",
+      "title": "Delivery-window LEAPS",
+      "thesis": "Buy in the first five sessions of January, April, July, or October \u2014 Tesla's usual delivery-print window \u2014 and hold about a quarter. Event study showed the 60-day Tesla/LEAPS drift after that window beat the average session.",
+      "metrics": {
+        "total_return": -0.8787336822039635,
+        "cagr": -0.40818971526756487,
+        "max_drawdown": -0.9358418260225193,
+        "ann_vol": 1.1185405905255874,
+        "sharpe": 0.0175655818754698,
+        "trade_count": 16.0,
+        "win_rate": 0.4375,
+        "avg_win": 0.452068680452646,
+        "avg_loss": -0.3959012169170341,
+        "profit_factor": 0.8881229929613357,
+        "avg_hold_bars": 36.25,
+        "calmar": -0.43617383185622066
+      },
+      "notes": [
+        "18-month ~0.70-delta calls marked with Black-Scholes and a realized-vol IV proxy.",
+        "Fills at next open. Options fee 50 bps per leg. Not a live options tape.",
+        "One position at a time; 100% of the sleeve is in the call when in a trade."
+      ],
+      "trades": [
+        {
+          "entry_date": "2022-10-04",
+          "exit_date": "2022-11-09",
+          "spot_entry": 250.52,
+          "spot_exit": 190.78,
+          "strike": 235.41,
+          "premium_in": 76.27,
+          "premium_out": 46.93,
+          "bars": 26,
+          "net_return": -0.3909,
+          "reason": "stop -41.6%",
+          "iv_in": 0.53
+        },
+        {
+          "entry_date": "2023-01-04",
+          "exit_date": "2023-01-27",
+          "spot_entry": 109.11,
+          "spot_exit": 162.43,
+          "strike": 113.83,
+          "premium_in": 42.57,
+          "premium_out": 85.27,
+          "bars": 16,
+          "net_return": 0.9831,
+          "reason": "take-profit 91.0%",
+          "iv_in": 0.815
+        },
+        {
+          "entry_date": "2023-04-04",
+          "exit_date": "2023-04-25",
+          "spot_entry": 197.32,
+          "spot_exit": 159.82,
+          "strike": 189.95,
+          "premium_in": 67.06,
+          "premium_out": 36.29,
+          "bars": 14,
+          "net_return": -0.4643,
+          "reason": "stop -40.6%",
+          "iv_in": 0.634
+        },
+        {
+          "entry_date": "2023-07-05",
+          "exit_date": "2023-08-16",
+          "spot_entry": 278.82,
+          "spot_exit": 228.02,
+          "strike": 261.77,
+          "premium_in": 84.28,
+          "premium_out": 46.47,
+          "bars": 30,
+          "net_return": -0.4541,
+          "reason": "stop -42.0%",
+          "iv_in": 0.524
+        },
+        {
+          "entry_date": "2023-10-03",
+          "exit_date": "2023-10-31",
+          "spot_entry": 248.61,
+          "spot_exit": 196.12,
+          "strike": 232.76,
+          "premium_in": 73.11,
+          "premium_out": 42.61,
+          "bars": 20,
+          "net_return": -0.423,
+          "reason": "stop -41.4%",
+          "iv_in": 0.502
+        },
+        {
+          "entry_date": "2024-01-03",
+          "exit_date": "2024-01-22",
+          "spot_entry": 244.98,
+          "spot_exit": 212.26,
+          "strike": 228.43,
+          "premium_in": 65.75,
+          "premium_out": 38.72,
+          "bars": 12,
+          "net_return": -0.417,
+          "reason": "stop -40.3%",
+          "iv_in": 0.438
+        },
+        {
+          "entry_date": "2024-04-02",
+          "exit_date": "2024-06-28",
+          "spot_entry": 164.75,
+          "spot_exit": 199.55,
+          "strike": 153.97,
+          "premium_in": 47.29,
+          "premium_out": 73.65,
+          "bars": 61,
+          "net_return": 0.542,
+          "reason": "time-stop 60 bars",
+          "iv_in": 0.484
+        },
+        {
+          "entry_date": "2024-07-02",
+          "exit_date": "2024-09-27",
+          "spot_entry": 218.89,
+          "spot_exit": 257.38,
+          "strike": 208.48,
+          "premium_in": 71.7,
+          "premium_out": 97.19,
+          "bars": 61,
+          "net_return": 0.3419,
+          "reason": "time-stop 60 bars",
+          "iv_in": 0.597
+        },
+        {
+          "entry_date": "2024-10-02",
+          "exit_date": "2024-10-24",
+          "spot_entry": 247.55,
+          "spot_exit": 244.68,
+          "strike": 236.5,
+          "premium_in": 82.05,
+          "premium_out": 92.06,
+          "bars": 16,
+          "net_return": 0.1108,
+          "reason": "stop -41.4%",
+          "iv_in": 0.608
+        },
+        {
+          "entry_date": "2025-01-03",
+          "exit_date": "2025-02-11",
+          "spot_entry": 381.48,
+          "spot_exit": 345.8,
+          "strike": 399.22,
+          "premium_in": 149.33,
+          "premium_out": 86.24,
+          "bars": 25,
+          "net_return": -0.4282,
+          "reason": "stop -41.4%",
+          "iv_in": 0.821
+        },
+        {
+          "entry_date": "2025-04-02",
+          "exit_date": "2025-07-01",
+          "spot_entry": 254.6,
+          "spot_exit": 298.46,
+          "strike": 270.13,
+          "premium_in": 101.06,
+          "premium_out": 124.43,
+          "bars": 61,
+          "net_return": 0.219,
+          "reason": "time-stop 60 bars",
+          "iv_in": 0.843
+        },
+        {
+          "entry_date": "2025-07-02",
+          "exit_date": "2025-09-29",
+          "spot_entry": 312.63,
+          "spot_exit": 444.35,
+          "strike": 326.64,
+          "premium_in": 122.17,
+          "premium_out": 167.27,
+          "bars": 61,
+          "net_return": 0.3555,
+          "reason": "time-stop 60 bars",
+          "iv_in": 0.818
+        },
+        {
+          "entry_date": "2025-10-02",
+          "exit_date": "2025-12-30",
+          "spot_entry": 470.54,
+          "spot_exit": 461.09,
+          "strike": 440.5,
+          "premium_in": 138.22,
+          "premium_out": 115.42,
+          "bars": 61,
+          "net_return": -0.1733,
+          "reason": "time-stop 60 bars",
+          "iv_in": 0.501
+        },
+        {
+          "entry_date": "2026-01-05",
+          "exit_date": "2026-03-04",
+          "spot_entry": 447.99,
+          "spot_exit": 397.85,
+          "strike": 417.81,
+          "premium_in": 121.86,
+          "premium_out": 74.0,
+          "bars": 40,
+          "net_return": -0.3988,
+          "reason": "stop -43.4%",
+          "iv_in": 0.447
+        },
+        {
+          "entry_date": "2026-04-02",
+          "exit_date": "2026-07-01",
+          "spot_entry": 364.2,
+          "spot_exit": 421.46,
+          "strike": 339.78,
+          "premium_in": 91.83,
+          "premium_out": 149.53,
+          "bars": 61,
+          "net_return": 0.6121,
+          "reason": "time-stop 60 bars",
+          "iv_in": 0.4
+        },
+        {
+          "entry_date": "2026-07-02",
+          "exit_date": "2026-07-24",
+          "spot_entry": 428.01,
+          "spot_exit": 320.72,
+          "strike": 406.13,
+          "premium_in": 137.98,
+          "premium_out": 81.74,
+          "bars": 15,
+          "net_return": -0.4135,
+          "reason": "stop -41.5%",
+          "iv_in": 0.581
+        }
+      ]
+    }
+  ],
+  "top3": [
+    "leverage_gap_only",
+    "dislocation_leaps",
+    "panic_reversal"
+  ]
+}
