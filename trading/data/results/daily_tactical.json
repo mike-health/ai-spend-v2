@@ -1,0 +1,107 @@
+{
+  "mode": "tactical",
+  "timeframe": "daily",
+  "metrics": {
+    "total_return": 0.3191948344844029,
+    "cagr": 0.07130575631765379,
+    "max_drawdown": -0.10603796340261717,
+    "ann_vol": 0.1272963878404541,
+    "sharpe": 0.6053129550903117,
+    "trade_count": 3.0,
+    "win_rate": 0.6666666666666666,
+    "avg_win": 0.21895249995414157,
+    "avg_loss": -0.10399595788226745,
+    "profit_factor": 4.210788657805623,
+    "avg_hold_bars": 6.666666666666667,
+    "buy_hold_underlying": 0.20314118497453815,
+    "buy_hold_derivative": -0.577031979431238,
+    "buy_hold_underlying_dd": -0.6505237426791655,
+    "buy_hold_derivative_dd": -0.8288116093624406,
+    "excess_vs_underlying": 0.11605364950986474
+  },
+  "notes": [
+    "Fills at next session open after a close signal.",
+    "Stops / take-profits decided on close, filled next open (gap risk included).",
+    "Fee assumption: 10.0 bps per leg.",
+    "Paper/live fills will be worse: no slippage model beyond the fee."
+  ],
+  "trades": [
+    {
+      "entry_date": "2024-04-03",
+      "exit_date": "2024-04-09",
+      "entry_price": 6.3933,
+      "exit_price": 7.0634,
+      "bars": 4,
+      "gross_return": 0.1048,
+      "net_return": 0.1026,
+      "reason": "mean-revert score=0.59",
+      "score_at_entry": -2.741
+    },
+    {
+      "entry_date": "2024-04-16",
+      "exit_date": "2024-04-19",
+      "entry_price": 5.7594,
+      "exit_price": 5.1708,
+      "bars": 3,
+      "gross_return": -0.1022,
+      "net_return": -0.104,
+      "reason": "stop -14.2%",
+      "score_at_entry": -1.996
+    },
+    {
+      "entry_date": "2025-11-14",
+      "exit_date": "2025-12-04",
+      "entry_price": 14.35,
+      "exit_price": 19.1999,
+      "bars": 13,
+      "gross_return": 0.338,
+      "net_return": 0.3353,
+      "reason": "take-profit 21.6%",
+      "score_at_entry": -1.807
+    }
+  ],
+  "equity_end": 13191.94834484403,
+  "start": "2022-08-09",
+  "end": "2026-08-17",
+  "data": {
+    "generated_at_utc": "2026-08-17T19:21:50.965444+00:00",
+    "tickers": {
+      "TSLA": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 340.8900146484375
+      },
+      "TSLL": {
+        "rows": 1009,
+        "start": "2022-08-09",
+        "end": "2026-08-17",
+        "last_close": 8.6850004196167
+      },
+      "TSLR": {
+        "rows": 745,
+        "start": "2023-08-28",
+        "end": "2026-08-17",
+        "last_close": 14.970000267028809
+      },
+      "QQQ": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 729.864990234375
+      },
+      "ARKK": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 81.88999938964844
+      },
+      "RKLB": {
+        "rows": 1437,
+        "start": "2020-11-24",
+        "end": "2026-08-17",
+        "last_close": 81.83499908447266
+      }
+    }
+  }
+}

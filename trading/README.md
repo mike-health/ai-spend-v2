@@ -74,6 +74,21 @@ python -m tesla_dislocation sensitivity --out data/results/sensitivity.json
 pytest
 ```
 
+## First backtest (through 2026-08-17)
+
+Full write-up: [`data/results/SUMMARY.md`](data/results/SUMMARY.md).
+
+Default overlay (TSLA core, TSLL only on dislocation, next-open, 10 bps/leg):
+
+- Overlay **+35.2%** vs TSLA **+20.3%** vs TSLL buy-and-hold **−57.7%**
+- 3 trades, 2 wins, average hold 6.7 days
+- Overlay drawdown matches Tesla (−65%). The tactical cash↔TSLL sleeve
+  made +31.9% with a −10.6% drawdown.
+- **No entry on 2026-08-17** (daily score +0.36)
+
+This is in-sample and thin. It is enough to start iterating, not enough to
+trade large.
+
 ## How to improve it
 
 The first version is intentionally simple so each change is measurable.

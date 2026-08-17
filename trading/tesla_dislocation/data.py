@@ -17,6 +17,7 @@ import pandas as pd
 from .config import UniverseConfig
 
 DEFAULT_CACHE_DIR = Path(__file__).resolve().parent.parent / "data" / "cache"
+DEFAULT_SNAPSHOT_DIR = Path(__file__).resolve().parent.parent / "data" / "snapshot"
 YAHOO_CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 USER_AGENT = "Mozilla/5.0 (compatible; tesla-dislocation/0.1; research)"
 
@@ -39,9 +40,28 @@ def _get(url: str, timeout: int = 30) -> bytes:
         return response.read()
 
 
-def fetch_yahoo_daily(symbol: str, range_spec: str = "max") -> pd.DataFrame:
-    """Download daily bars and return split-adjusted OHLC plus volume."""
-    query = f"{YAHOO_CHART.format(symbol=symbol)}?interval=1d&range={range_spec}&events=div%2Csplit"
+def _yahoo_query(symbol: str, start: datetime, end: datetime) -> str:
+    period1 = int(start.replace(tzinfo=timezone.utc).timestamp())
+    period2 = int(end.replace(tzinfo=timezone.utc).timestamp())
+    return (
+        f"{YAHOO_CHART.format(symbol=symbol)}"
+        f"?interval=1d&period1={period1}&period2={period2}&events=div%2Csplit"
+    )
+
+
+def fetch_yahoo_daily(
+    symbol: str,
+    start: datetime | None = None,
+    end: datetime | None = None,
+) -> pd.DataFrame:
+    """Download daily bars and return split-adjusted OHLC plus volume.
+
+    Yahoo's ``range=max`` downsamples to weekly/monthly. Explicit period
+    timestamps keep interval=1d as true daily bars.
+    """
+    start = start or datetime(2018, 1, 1)
+    end = end or datetime.now(timezone.utc).replace(tzinfo=None)
+    query = _yahoo_query(symbol, start, end)
     payload = json.loads(_get(query))
     result = (payload.get("chart") or {}).get("result")
     if not result:
@@ -84,19 +104,35 @@ def _cache_path(cache_dir: Path, symbol: str) -> Path:
     return cache_dir / f"{symbol.upper()}.csv"
 
 
+def looks_daily(frame: pd.DataFrame) -> bool:
+    """Reject weekly/monthly leftovers from Yahoo range=max downloads."""
+    if frame is None or len(frame) < 30:
+        return False
+    span = (frame.index.max() - frame.index.min()).days
+    if span <= 0:
+        return False
+    return (len(frame) / span) > 0.4
+
+
 def load_or_fetch(
     symbol: str,
     cache_dir: Path | None = None,
     refresh: bool = False,
-    range_spec: str = "max",
 ) -> PriceFrame:
     cache_dir = cache_dir or DEFAULT_CACHE_DIR
     cache_dir.mkdir(parents=True, exist_ok=True)
     path = _cache_path(cache_dir, symbol)
     if path.exists() and not refresh:
         frame = pd.read_csv(path, index_col=0, parse_dates=True)
-        return PriceFrame(symbol.upper(), frame)
-    frame = fetch_yahoo_daily(symbol, range_spec=range_spec)
+        if looks_daily(frame):
+            return PriceFrame(symbol.upper(), frame)
+    snapshot = DEFAULT_SNAPSHOT_DIR / f"{symbol.upper()}.csv"
+    if snapshot.exists() and not refresh:
+        frame = pd.read_csv(snapshot, index_col=0, parse_dates=True)
+        if looks_daily(frame):
+            frame.to_csv(path)
+            return PriceFrame(symbol.upper(), frame)
+    frame = fetch_yahoo_daily(symbol)
     frame.to_csv(path)
     return PriceFrame(symbol.upper(), frame)
 

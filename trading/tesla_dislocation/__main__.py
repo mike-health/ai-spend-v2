@@ -94,21 +94,25 @@ def cmd_sensitivity(args: argparse.Namespace) -> int:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Tesla derivative dislocation model")
-    parser.add_argument("--refresh", action="store_true", help="refetch Yahoo prices")
-    parser.add_argument("--cache-dir", default=None)
-    parser.add_argument("--weekly", action="store_true")
-    parser.add_argument("--tactical", action="store_true", help="cash↔TSLL instead of TSLA↔TSLL")
-    parser.add_argument("--entry-z", type=float, default=None)
-    parser.add_argument("--no-pa-confirm", action="store_true")
-    parser.add_argument("--trend-filter", action="store_true")
-    parser.add_argument("--fee-bps", type=float, default=10.0)
-    parser.add_argument("--out", default=None)
+    shared = argparse.ArgumentParser(add_help=False)
+    shared.add_argument("--refresh", action="store_true", help="refetch Yahoo prices")
+    shared.add_argument("--cache-dir", default=None)
+    shared.add_argument("--weekly", action="store_true")
+    shared.add_argument("--tactical", action="store_true", help="cash↔TSLL instead of TSLA↔TSLL")
+    shared.add_argument("--entry-z", type=float, default=None)
+    shared.add_argument("--no-pa-confirm", action="store_true")
+    shared.add_argument("--trend-filter", action="store_true")
+    shared.add_argument("--fee-bps", type=float, default=10.0)
+    shared.add_argument("--out", default=None)
+    parser = argparse.ArgumentParser(
+        description="Tesla derivative dislocation model",
+        parents=[shared],
+    )
     sub = parser.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("backtest")
-    scan_p = sub.add_parser("scan")
+    sub.add_parser("backtest", parents=[shared])
+    scan_p = sub.add_parser("scan", parents=[shared])
     scan_p.add_argument("--paper", action="store_true")
-    sub.add_parser("sensitivity")
+    sub.add_parser("sensitivity", parents=[shared])
     return parser
 
 

@@ -65,7 +65,8 @@ def _metrics(equity: pd.Series, trades: list[Trade], timeframe: str) -> dict[str
     if equity.empty or float(equity.iloc[0]) == 0:
         return {}
     total = float(equity.iloc[-1] / equity.iloc[0] - 1.0)
-    years = max(len(equity) / ann, 1e-9)
+    calendar_days = max((equity.index[-1] - equity.index[0]).days, 1)
+    years = max(calendar_days / 365.25, 1e-9)
     cagr = (1.0 + total) ** (1.0 / years) - 1.0 if years > 0 and (1.0 + total) > 0 else float("nan")
     vol = float(rets.std(ddof=1) * np.sqrt(ann)) if len(rets) > 2 else float("nan")
     sharpe = float((rets.mean() * ann) / vol) if vol and vol > 0 else float("nan")
@@ -111,12 +112,10 @@ def run_backtest(
     under_ohlc = prices[config.universe.underlying].frame
     deriv_ohlc = prices[config.universe.derivative].frame
     if config.timeframe == "weekly":
-        under_ohlc = under_ohlc.resample("W-FRI").agg(
-            {"open": "first", "high": "max", "low": "min", "close": "last", "volume": "sum"}
-        )
-        deriv_ohlc = deriv_ohlc.resample("W-FRI").agg(
-            {"open": "first", "high": "max", "low": "min", "close": "last", "volume": "sum"}
-        )
+        from .features import _to_weekly
+
+        under_ohlc = _to_weekly(under_ohlc)
+        deriv_ohlc = _to_weekly(deriv_ohlc)
 
     idx = marked.index.intersection(under_ohlc.index).intersection(deriv_ohlc.index)
     marked = marked.loc[idx]
@@ -231,6 +230,8 @@ def run_backtest(
     metrics = _metrics(eq, trades, config.timeframe)
     metrics["buy_hold_underlying"] = float(under_bh.iloc[-1] / under_bh.iloc[0] - 1.0)
     metrics["buy_hold_derivative"] = float(deriv_bh.iloc[-1] / deriv_bh.iloc[0] - 1.0)
+    metrics["buy_hold_underlying_dd"] = _max_drawdown(under_bh)
+    metrics["buy_hold_derivative_dd"] = _max_drawdown(deriv_bh)
     metrics["excess_vs_underlying"] = metrics["total_return"] - metrics["buy_hold_underlying"]
     return BacktestResult(
         mode=config.mode,

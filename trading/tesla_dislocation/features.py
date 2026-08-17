@@ -125,7 +125,9 @@ def _to_weekly(ohlc: pd.DataFrame) -> pd.DataFrame:
         "close": "last",
         "volume": "sum",
     }
-    return ohlc.resample("W-FRI").agg(agg).dropna(subset=["close"])
+    weekly = ohlc.resample("W-FRI").agg(agg).dropna(subset=["close"])
+    last = ohlc.index.max()
+    return weekly[weekly.index <= last]
 
 
 def build_feature_frame(

@@ -49,7 +49,7 @@ def format_backtest(result: BacktestResult) -> str:
         "|---|---:|---:|---:|",
         f"| Total return | {m.get('total_return', float('nan')):.1%} | {m.get('buy_hold_underlying', float('nan')):.1%} | {m.get('buy_hold_derivative', float('nan')):.1%} |",
         f"| CAGR | {m.get('cagr', float('nan')):.1%} |  |  |",
-        f"| Max drawdown | {m.get('max_drawdown', float('nan')):.1%} |  |  |",
+        f"| Max drawdown | {m.get('max_drawdown', float('nan')):.1%} | {m.get('buy_hold_underlying_dd', float('nan')):.1%} | {m.get('buy_hold_derivative_dd', float('nan')):.1%} |",
         f"| Sharpe (rf=0) | {m.get('sharpe', float('nan')):.2f} |  |  |",
         f"| Excess vs TSLA | {m.get('excess_vs_underlying', float('nan')):.1%} |  |  |",
         "",
