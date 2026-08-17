@@ -13,6 +13,7 @@ from .config import StrategyConfig, UniverseConfig
 from .data import load_universe, snapshot_meta
 from .paper import paper_plan
 from .report import backtest_dict, format_backtest, format_scan, write_json
+from .aggressive import discover_aggressive
 from .discover import discover_leaps
 from .scan import scan, scan_to_dict
 
@@ -65,6 +66,13 @@ def cmd_scan(args: argparse.Namespace) -> int:
         print(json.dumps(paper_plan(result), indent=2))
     if args.out:
         write_json(Path(args.out), scan_to_dict(result))
+    return 0
+
+
+def cmd_aggressive(args: argparse.Namespace) -> int:
+    out_dir = Path(args.out) if args.out else Path("data/results")
+    bundle = discover_aggressive(refresh=args.refresh, out_dir=out_dir)
+    print(bundle["text"])
     return 0
 
 
@@ -124,6 +132,7 @@ def build_parser() -> argparse.ArgumentParser:
     scan_p.add_argument("--paper", action="store_true")
     sub.add_parser("sensitivity", parents=[shared])
     sub.add_parser("leaps", parents=[shared])
+    sub.add_parser("aggressive", parents=[shared])
     return parser
 
 
@@ -138,6 +147,8 @@ def main() -> int:
         return cmd_sensitivity(args)
     if args.cmd == "leaps":
         return cmd_leaps(args)
+    if args.cmd == "aggressive":
+        return cmd_aggressive(args)
     parser.error(f"unknown command {args.cmd}")
     return 2
 

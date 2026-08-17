@@ -63,7 +63,11 @@ money, and the setups that did not, are in
 
 ```bash
 python -m tesla_dislocation leaps
+python -m tesla_dislocation aggressive   # short-dated calls + TSLL sprints
 ```
+
+Aggressive short-hold ranking (45-day 50Δ calls and TSLL 5-day sprints on
+the same 1.5σ gap): [`data/results/AGGRESSIVE.md`](data/results/AGGRESSIVE.md).
 
 ## Commands
 
