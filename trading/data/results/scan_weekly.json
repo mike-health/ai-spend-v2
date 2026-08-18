@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-08-14",
+  "underlying": "TSLA",
+  "derivative": "TSLL",
+  "timeframe": "weekly",
+  "score": -0.045554227766032296,
+  "z_leverage_gap": -0.04250195892000658,
+  "z_log_residual": -0.45116955861429453,
+  "z_rel_potential": -0.4556904505906591,
+  "z_tandem": 0.8662596881383774,
+  "sig_down": false,
+  "volume_spike": false,
+  "under_above_trend": false,
+  "action": "hold",
+  "in_position": false,
+  "reason": "",
+  "would_enter": false,
+  "commentary": "Composite score -0.05 is not dislocated. No tactical TSLL entry from this model today. Significant down-bar confirmation is missing."
+}

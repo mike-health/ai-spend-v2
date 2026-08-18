@@ -1,0 +1,85 @@
+{
+  "mode": "overlay",
+  "timeframe": "weekly",
+  "metrics": {
+    "total_return": 0.4799935876904464,
+    "cagr": 0.10282542470587108,
+    "max_drawdown": -0.6272952191073535,
+    "ann_vol": 0.5963658950252793,
+    "sharpe": 0.4493695927442772,
+    "trade_count": 1.0,
+    "win_rate": 1.0,
+    "avg_win": 0.7425724406277971,
+    "avg_loss": 0.0,
+    "profit_factor": Infinity,
+    "avg_hold_bars": 1.0,
+    "buy_hold_underlying": 0.1407858894318328,
+    "buy_hold_derivative": -0.6060331590857233,
+    "buy_hold_underlying_dd": -0.6272952191073535,
+    "buy_hold_derivative_dd": -0.7913453873180574,
+    "excess_vs_underlying": 0.33920769825861363
+  },
+  "notes": [
+    "Fills at next session open after a close signal.",
+    "Stops / take-profits decided on close, filled next open (gap risk included).",
+    "Fee assumption: 10.0 bps per leg (two legs on each overlay switch).",
+    "Paper/live fills will be worse: no slippage model beyond the fee."
+  ],
+  "trades": [
+    {
+      "entry_date": "2024-04-26",
+      "exit_date": "2024-05-03",
+      "entry_price": 4.6003,
+      "exit_price": 8.0324,
+      "bars": 1,
+      "gross_return": 0.7461,
+      "net_return": 0.7426,
+      "reason": "take-profit 28.4%",
+      "score_at_entry": -2.062
+    }
+  ],
+  "equity_end": 15052.287264682436,
+  "start": "2022-08-12",
+  "end": "2026-08-14",
+  "data": {
+    "generated_at_utc": "2026-08-17T19:22:10.501560+00:00",
+    "tickers": {
+      "TSLA": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 340.8900146484375
+      },
+      "TSLL": {
+        "rows": 1009,
+        "start": "2022-08-09",
+        "end": "2026-08-17",
+        "last_close": 8.6850004196167
+      },
+      "TSLR": {
+        "rows": 745,
+        "start": "2023-08-28",
+        "end": "2026-08-17",
+        "last_close": 14.970000267028809
+      },
+      "QQQ": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 729.864990234375
+      },
+      "ARKK": {
+        "rows": 2167,
+        "start": "2018-01-02",
+        "end": "2026-08-17",
+        "last_close": 81.88999938964844
+      },
+      "RKLB": {
+        "rows": 1437,
+        "start": "2020-11-24",
+        "end": "2026-08-17",
+        "last_close": 81.83499908447266
+      }
+    }
+  }
+}
