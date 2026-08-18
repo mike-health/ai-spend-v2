@@ -17,6 +17,8 @@ from .aggressive import discover_aggressive
 from .discover import discover_leaps
 from .scan import scan, scan_to_dict
 from .trader_discovery import asdict, run_nightly_trader_scan, save_report
+from .multi_asset_scanner import scan_all_leveraged_pairs
+
 
 
 
@@ -121,6 +123,14 @@ def cmd_discover_traders(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_scan_multi(args: argparse.Namespace) -> int:
+    results = scan_all_leveraged_pairs()
+    data = [r.__dict__ for r in results]
+    print(json.dumps(data, indent=2))
+    if args.out:
+        write_json(Path(args.out), {"scan": data})
+    return 0
+
 
 def build_parser() -> argparse.ArgumentParser:
     shared = argparse.ArgumentParser(add_help=False)
@@ -145,6 +155,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("leaps", parents=[shared])
     sub.add_parser("aggressive", parents=[shared])
     sub.add_parser("discover-traders", parents=[shared])
+    sub.add_parser("scan-multi", parents=[shared])
     return parser
 
 
@@ -163,6 +174,8 @@ def main() -> int:
         return cmd_aggressive(args)
     if args.cmd == "discover-traders":
         return cmd_discover_traders(args)
+    if args.cmd == "scan-multi":
+        return cmd_scan_multi(args)
     parser.error(f"unknown command {args.cmd}")
     return 2
 

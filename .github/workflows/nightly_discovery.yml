@@ -28,6 +28,7 @@ jobs:
           cd trading
           python -m tesla_dislocation discover-traders --out data/results/trader_discovery_nightly.json
           python -m tesla_dislocation scan --paper --out data/results/scan_daily.json
+          python -m tesla_dislocation scan-multi --out data/results/scan_multi_asset.json
 
       - name: Commit and save nightly results
         run: |
